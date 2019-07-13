@@ -43,6 +43,7 @@
 
 ## 打赏
 
-![Image text](http://biaoqingbao.haoshenqi.top/img/wechat.jpg)
+![Image text](http://biaoqingbao.haoshenqi.top/img/wechat.jpg#pic_center)
 
 ![Image text](http://biaoqingbao.haoshenqi.top/img/alipay.jpg)
+<img src="http://biaoqingbao.haoshenqi.top/img/alipay.jpg" width = "400" height = "260" alt="图片名称" align=center>
