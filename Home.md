@@ -10,9 +10,6 @@
             http://api.haoshenqi.top/holiday?date=2019-05-01
             http://api.haoshenqi.top/holiday?date=2019-05
             http://api.haoshenqi.top/holiday?date=2019
-            date yyyy-MM-dd 类型日期
-            month yyyy-MM 类型月份
-            year yyyy 类型年份
 
 ## 1-3 响应
 
