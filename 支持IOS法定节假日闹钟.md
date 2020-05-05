@@ -18,7 +18,8 @@
 [iclod 地址](https://www.icloud.com/shortcuts/40642ab98e8c47659e0df85e916c7314)
 将会离开微信，页面跳转到添加快捷指令页面，点击最下方添加【不受信任的快捷指令】。
 #### 可能出现的问题
- ![alt](https://blog.babyrabbit.cn/upload/2020/05/709fc0a38ign2q4vfcnf7mih94.jpg)
+
+![alt](https://blog.babyrabbit.cn/upload/2020/05/709fc0a38ign2q4vfcnf7mih94.jpg)
 ![alt](https://blog.babyrabbit.cn/upload/2020/05/27ld6ib3m0ifcp010clbeo5q16.jpg)
 这时候需要在【设置】->【快捷指令】里打开【允许不受信任的快捷指令】。完成后再执行步骤3。
 本条快捷指令很安全，不会获取您的任何信息，但是如果您很小心谨慎，可以使用方法二自己创keneng 建快捷指令。
