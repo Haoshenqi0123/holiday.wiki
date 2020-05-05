@@ -15,8 +15,8 @@
 
 ### 方法2 自己创建
 【快捷指令】->【我的快捷指令】
-![alt](http://blog.babyrabbit.cn/upload/2020/04/qjuo95oqcqj6fq6sn81r9k4udh.png)
-![alt](http://blog.babyrabbit.cn/upload/2020/04/7528jkgormiecqfckb420fgqtt.png)
+![alt](https://blog.babyrabbit.cn/upload/2020/04/qjuo95oqcqj6fq6sn81r9k4udh.png)
+![alt](https://blog.babyrabbit.cn/upload/2020/04/7528jkgormiecqfckb420fgqtt.png)
 
 #### tips
     如果在第一步里你修改了你的闹钟名字，快捷操作这里记得也要修改
@@ -25,8 +25,8 @@
 【快捷指令】->【自动化】 新建 
 
 【快捷指令】->【自动化】
-![alt](http://blog.babyrabbit.cn/upload/2020/04/s78dgouif4ggmqhdrtpcrb4noj.png)
-![alt](http://blog.babyrabbit.cn/upload/2020/04/v6u3f90kpcim9ri373i0jq2et4.png)
+![alt](https://blog.babyrabbit.cn/upload/2020/04/s78dgouif4ggmqhdrtpcrb4noj.png)
+![alt](https://blog.babyrabbit.cn/upload/2020/04/v6u3f90kpcim9ri373i0jq2et4.png)
 #### tips
 【运行前询问一定要关掉！】否则每次闹钟响之前操作系统还要问你一下是否要开启闹钟，这也是为什么一定要做第二步设置勿扰模式的原因，因为只有勿扰模式可以关闭运行前询问
     
