@@ -43,6 +43,6 @@
 
 ## 打赏
 
-<img src="http://biaoqingbao.haoshenqi.top/img/wechat.jpg" width = "400" height = "400" alt="图片名称" align=center>
+<img src="https://blog.babyrabbit.cn/upload/2020/05/3b5onscktghpdqtsdp1ih82ij7.jpg" width = "400" height = "400" alt="图片名称" align=center>
 
-<img src="http://biaoqingbao.haoshenqi.top/img/alipay.jpg" width = "400" height = "400" alt="图片名称" align=center>
+<img src="https://blog.babyrabbit.cn/upload/2020/05/41cguoniu4gi4okrt4j57cvkk8.jpg" width = "400" height = "400" alt="图片名称" align=center>
